@@ -1,17 +1,17 @@
 {
-  "id": "our-pf2e-fixes",
-  "title": "Our PF2e Fixes",
-  "description": "Group fixes for badly automated Pathfinder 2e abilities. Currently: Witch feat Spirit Familiar (Shed Spirit).",
-  "version": "0.1.2",
+  "id": "spirit-shedder",
+  "title": "Spirit Shedder",
+  "description": "Fix the witch's Shed Spirit ability (from Spirit Familiar Feat)",
+  "version": "0.1.3",
   "socket": true,
   "authors": [
     {
       "name": "TheNerdCheck"
     }
   ],
-  "url": "https://github.com/TheNerdCheck/our-pf2e-fixes",
-  "manifest": "https://github.com/TheNerdCheck/our-pf2e-fixes/releases/latest/download/module.json",
-  "download": "https://github.com/TheNerdCheck/our-pf2e-fixes/releases/download/0.1.2/module.zip",
+  "url": "https://github.com/TheNerdCheck/spirit-shedder",
+  "manifest": "https://github.com/TheNerdCheck/spirit-shedder/releases/latest/download/module.json",
+  "download": "https://github.com/TheNerdCheck/spirit-shedder/releases/download/0.1.3/module.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14"

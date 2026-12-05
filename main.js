@@ -1,8 +1,8 @@
 /**
- * Our PF2e Fixes - Shed Spirit (Witch feat: Spirit Familiar)
+ * Fixed Shed Spirit (Witch feat: Spirit Familiar)
  *
  * Usage (script macro, run as the player):
- *   game.modules.get("our-pf2e-fixes").api.shedSpirit();
+ *   game.modules.get("spirit-shedder").api.shedSpirit();
  *
  * Select the familiar's (or the witch's) token, target the enemy, run the macro.
  *
@@ -15,7 +15,7 @@
  *      and asks for the ally who gets half of it as healing.
  */
 
-const MODULE_ID = "our-pf2e-fixes";
+const MODULE_ID = "spirit-shedder";
 
 // Index = PF2e degreeOfSuccess: 0 crit. failure, 1 failure, 2 success, 3 crit. success
 const DEGREE = ["Critical Failure", "Failure", "Success", "Critical Success"];
@@ -205,7 +205,7 @@ async function chooseAlly(amount) {
 /* ------------------------------------------------------------------ */
 
 async function shedSpirit() {
-  if (!socket) return ui.notifications.error("Our PF2e Fixes: socketlib is not ready.");
+  if (!socket) return ui.notifications.error("Spirit Shedder: socketlib is not ready.");
 
   const sel = canvas.tokens.controlled[0];
   const selActor = sel?.actor;
